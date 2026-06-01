@@ -1,0 +1,302 @@
+﻿
+<!-- TopNavBar -->
+<header class="bg-clinical-white dark:bg-deep-forest border-b border-outline-variant dark:border-outline fixed top-0 w-full z-[100]">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-unit max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md text-deep-forest dark:text-clinical-white tracking-tight">
+                AESTHETIQUE
+            </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-soft-sage transition-colors duration-300 font-label-md" href="#">Shop</a>
+<a class="text-deep-forest dark:text-clinical-white border-b-2 border-deep-forest dark:border-clinical-white pb-1 font-label-md" href="#">Customize</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-soft-sage transition-colors duration-300 font-label-md" href="#">Clinical Science</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-soft-sage transition-colors duration-300 font-label-md" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-deep-forest dark:text-clinical-white">shopping_bag</button>
+<button class="material-symbols-outlined text-deep-forest dark:text-clinical-white">person</button>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Title -->
+<section class="w-full px-margin-desktop mt-20 mb-10">
+<div class="max-w-container-max mx-auto">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-soft-sage block mb-4">The Personalization Suite</span>
+<h1 class="font-display-lg text-display-lg text-deep-forest leading-tight">Brand Your Excellence</h1>
+</div>
+</section>
+<!-- Customization Canvas Area -->
+<section class="w-full px-margin-desktop mb-section-gap">
+<div class="max-w-container-max mx-auto flex flex-col lg:flex-row gap-gutter">
+<!-- Sidebar Control Panel -->
+<aside class="w-full lg:w-96 flex flex-col gap-8">
+<div class="bg-clinical-white border border-outline-variant p-8 flex flex-col gap-8">
+<div>
+<h3 class="font-label-md text-label-md uppercase text-on-surface-variant mb-6">Identity Upload</h3>
+<div class="border-2 border-dashed border-outline-variant hover:border-soft-sage transition-colors p-10 flex flex-col items-center justify-center cursor-pointer group bg-surface" id="drop-zone">
+<span class="material-symbols-outlined text-outline text-4xl mb-4 group-hover:text-soft-sage transition-colors">cloud_upload</span>
+<p class="font-label-md text-label-md text-center text-on-surface-variant">Upload Your Logo<br/><span class="font-normal opacity-60">SVG, PNG or AI (Max 5MB)</span></p>
+<input accept="image/*" class="hidden" id="file-input" type="file"/>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h3 class="font-label-md text-label-md uppercase text-on-surface-variant">Live Preview Status</h3>
+<div class="flex items-center gap-3">
+<span class="flex h-2 w-2 rounded-full bg-warm-sand animate-pulse"></span>
+<span class="text-body-md font-medium text-deep-forest">Rendering Active</span>
+</div>
+<div class="h-1 bg-laboratory-grey w-full">
+<div class="h-full bg-deep-forest w-3/4 transition-all duration-1000"></div>
+</div>
+<p class="text-label-sm text-on-surface-variant italic">Applying clinical transparency filters...</p>
+</div>
+<div class="pt-6 border-t border-outline-variant">
+<h3 class="font-label-md text-label-md uppercase text-on-surface-variant mb-4">Packaging Material</h3>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-3 border border-deep-forest font-label-sm text-deep-forest">Clinical White</button>
+<button class="py-3 border border-outline-variant font-label-sm text-on-surface-variant opacity-60">Frosted Glass</button>
+</div>
+</div>
+</div>
+<div class="bg-laboratory-grey p-6">
+<p class="text-label-sm leading-relaxed text-on-surface-variant">
+                            Our proprietary UV-cured printing process ensures your brand identity adheres perfectly to our medical-grade bottles, resisting moisture and formula exposure.
+                        </p>
+</div>
+</aside>
+<!-- Mockup Display Canvas -->
+<div class="flex-1 bg-surface-container-low border border-outline-variant canvas-grid min-h-[600px] relative overflow-hidden flex items-center justify-center p-12">
+<div class="grid grid-cols-2 md:grid-cols-5 gap-4 items-end perspective-view">
+<!-- Product 1 -->
+<div class="flex flex-col items-center gap-4 group">
+<div class="relative transition-transform duration-500 hover:-translate-y-4">
+<img alt="Product 1" class="w-full h-auto drop-shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQHvmai3elucAAq0GSvWkxbb8UEQlxYlOVTQBcCFLmNFxhi7xFiKxpGGaZ10jS3ztREfy_rv546DoJTHsBinveuGIBYHU9oX4NsUSxwP2jGRIVgECVnaS0G-ludlABjJUCImKnOSSOiwtuKYuBexqkMOHdCixtYowlUSx0kUcZ5etP_0KdLHmcxCIstaqhfyLyLK316jz-sd7diqmaPvyFmcKogh2QW-Fgf02qCUWNPnbbWnNLExUJxTrHxn1xubjL4NYrIcdtB1E"/>
+<div class="custom-logo-overlay absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 flex items-center justify-center">
+<img class="max-w-full max-h-full opacity-0 transition-opacity duration-300" id="preview-logo-1" src=""/>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant opacity-50">250ml Low Poo</span>
+</div>
+<!-- Product 2 -->
+<div class="flex flex-col items-center gap-4 group">
+<div class="relative transition-transform duration-500 hover:-translate-y-4 delay-75">
+<img alt="Product 2" class="w-full h-auto drop-shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClymahmaMTQN_xxQcAxsopiJmQjFpxZvl7Qn_rHe0T1z0g3jYG6MtnbYD1lGAtXLkwFkHrHxbg0c3MZaNLIIx4Uw6ANp9s--w3ntDL_vVbupEDwd_6qmez7nRdfqdHsaQCg0Hg5cj3SI6ssVJI8bCzE1Rjy7htDykohsA0eNxZMutRqbQP4O7QnV5iKJwbfpNhYJlyp4H8kYppfsGG7OsGUy9q1QYM1LK5uPoU-1RxtMOUH9vkdL4pWoWqzFJB_PdmWBLMUjzjRX4"/>
+<div class="custom-logo-overlay absolute top-[40%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center">
+<img class="max-w-full max-h-full opacity-0 transition-opacity duration-300" id="preview-logo-2" src=""/>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant opacity-50">120ml Soothing</span>
+</div>
+<!-- Product 3 -->
+<div class="flex flex-col items-center gap-4 group">
+<div class="relative transition-transform duration-500 hover:-translate-y-4 delay-150">
+<img alt="Product 3" class="w-full h-auto drop-shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9IGhLOl262ZJVdta4uNBxqX1_h3irGYQeElBd7wEvFcYTTibJHXOwezLotrpQLpULk6A1N0dAHV66lXa0z7t1sDcXNxR4grEbC9X9H5kAkrma6ssdYKCnB5SNhhUpVg1qpGn7xyykWlC4vz7u-HEgKry-18byjPLASotygrD_XlOvrZv72t49Dj5YunNlMcvsOoTHRdgBYPkcz8oGFNL6BcwUvwDuSPWUT7HuB00bIBTsGeO-octj07JbS0Zh-gsvY8qV5wRaFOw"/>
+<div class="custom-logo-overlay absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center">
+<img class="max-w-full max-h-full opacity-0 transition-opacity duration-300" id="preview-logo-3" src=""/>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant opacity-50">60ml Growth</span>
+</div>
+<!-- Product 4 -->
+<div class="flex flex-col items-center gap-4 group">
+<div class="relative transition-transform duration-500 hover:-translate-y-4 delay-200">
+<img alt="Product 4" class="w-full h-auto drop-shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFUvyLuEcnP2oEPu7ci6MDijr0fe5He5Mp7z2pM4-d7mQnDA1AHHCNtwqWEQ1kPsjCZAqsxYpxDTkcXmBsoYx4WB2c6fC4l8Wao8jsvSnk1aaYXnsiPUKM8nXU8LC4txfDudZWYgUpqIfJUrXUdxL1xFUfPA1vg_1gdJ4LVQ0L18sYjU5-Nerqi7OY0UeXuy8vDp6do2fS8kelksq-iJ_TEZWktUomLWW0fVi62KD4bREk311BcQjqpWYKBPzzMBkjIEVJ_zYSKDI"/>
+<div class="custom-logo-overlay absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-6 h-6 flex items-center justify-center">
+<img class="max-w-full max-h-full opacity-0 transition-opacity duration-300" id="preview-logo-4" src=""/>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant opacity-50">30ml Hair Oil</span>
+</div>
+<!-- Product 5 -->
+<div class="flex flex-col items-center gap-4 group">
+<div class="relative transition-transform duration-500 hover:-translate-y-4 delay-300">
+<img alt="Product 5" class="w-full h-auto drop-shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEb_NMJYYsTOaapDv7qvuHa0_QAQ7h2kxFFaPJHJ_mJ97hvN_fXDoBDxDMkIWTL3J40dSGwt_oRoCD4AbCpneG5k36l3I1cfBv_mE2JWufrVs2BNDjRCiGmnnWDy7z4AFqg8owpMOSwq6iqaPVaK-VGqK71UsnELVLu6F0RM-_p8RR7DNHz7pTy7gAlceYQZfR54FCOOYHrIORNEJ54yS7xPRhYqhDh6HYxMta9ctFiIQoX_MZQHaRdvtSkGjYbCfUsIegSLRlEMM"/>
+<div class="custom-logo-overlay absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center">
+<img class="max-w-full max-h-full opacity-0 transition-opacity duration-300" id="preview-logo-5" src=""/>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant opacity-50">150ml Foam</span>
+</div>
+</div>
+<!-- Overlay Label -->
+<div class="absolute bottom-8 right-8 text-right">
+<p class="font-headline-md text-headline-md text-deep-forest opacity-20 select-none">MOCKUP_ENVIRONMENT_04</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Tiers Section -->
+<section class="w-full px-margin-desktop py-section-gap bg-laboratory-grey">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-deep-forest mb-4">Investment Structures</h2>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto">Select the volume of kits required for your clinical practice or luxury salon environment.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Tier 1 -->
+<div class="bg-clinical-white p-10 border border-outline-variant flex flex-col h-full group hover:border-deep-forest transition-colors">
+<span class="font-label-sm text-label-sm text-soft-sage uppercase mb-2">Boutique</span>
+<h3 class="font-headline-md text-headline-md text-deep-forest mb-6">Essential</h3>
+<div class="mb-8">
+<span class="text-3xl font-headline-md text-deep-forest">$2,400</span>
+<span class="text-label-sm text-on-surface-variant ml-2">($120 / kit)</span>
+</div>
+<ul class="flex flex-col gap-4 mb-12 flex-1">
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                20 Full Treatment Kits
+                            </li>
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                Single Logo Placement
+                            </li>
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                Standard Shipping
+                            </li>
+</ul>
+<button class="w-full bg-surface border border-outline-variant py-4 font-label-md text-deep-forest uppercase tracking-widest hover:bg-deep-forest hover:text-clinical-white transition-all">Add to Cart</button>
+</div>
+<!-- Tier 2 -->
+<div class="bg-clinical-white p-10 border-2 border-deep-forest flex flex-col h-full relative">
+<div class="absolute top-0 right-0 bg-deep-forest text-clinical-white px-4 py-1 text-label-sm uppercase tracking-tighter">Most Popular</div>
+<span class="font-label-sm text-label-sm text-soft-sage uppercase mb-2">Professional</span>
+<h3 class="font-headline-md text-headline-md text-deep-forest mb-6">Practice</h3>
+<div class="mb-8">
+<span class="text-3xl font-headline-md text-deep-forest">$5,250</span>
+<span class="text-label-sm text-on-surface-variant ml-2">($105 / kit)</span>
+</div>
+<ul class="flex flex-col gap-4 mb-12 flex-1">
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                50 Full Treatment Kits
+                            </li>
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                Logo + Custom Formula Tag
+                            </li>
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                Priority Clinical Support
+                            </li>
+</ul>
+<button class="w-full bg-deep-forest py-4 font-label-md text-clinical-white uppercase tracking-widest hover:bg-soft-sage transition-all">Add to Cart</button>
+</div>
+<!-- Tier 3 -->
+<div class="bg-clinical-white p-10 border border-outline-variant flex flex-col h-full group hover:border-deep-forest transition-colors">
+<span class="font-label-sm text-label-sm text-soft-sage uppercase mb-2">Network</span>
+<h3 class="font-headline-md text-headline-md text-deep-forest mb-6">Elite</h3>
+<div class="mb-8">
+<span class="text-3xl font-headline-md text-deep-forest">$9,000+</span>
+<span class="text-label-sm text-on-surface-variant ml-2">($90 / kit)</span>
+</div>
+<ul class="flex flex-col gap-4 mb-12 flex-1">
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                100+ Custom Kits
+                            </li>
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                Fully Bespoke Packaging
+                            </li>
+<li class="flex items-center gap-3 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-soft-sage text-lg">check_circle</span>
+                                White-Glove Onboarding
+                            </li>
+</ul>
+<button class="w-full bg-surface border border-outline-variant py-4 font-label-md text-deep-forest uppercase tracking-widest hover:bg-deep-forest hover:text-clinical-white transition-all">Add to Cart</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-desktop flex flex-col md:flex-row justify-between items-center border-t border-outline-variant bg-laboratory-grey dark:bg-deep-forest">
+<div class="flex flex-col items-center md:items-start gap-4 mb-10 md:mb-0">
+<span class="font-headline-md text-headline-md text-deep-forest">AESTHETIQUE</span>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">Â© 2024 AESTHETIQUE CLINICAL. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-warm-sand transition-colors" href="#">Dermatology Research</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-warm-sand transition-colors" href="#">Customization Portal</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-warm-sand transition-colors" href="#">Shipping &amp; Returns</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-warm-sand transition-colors" href="#">Privacy</a>
+</div>
+</footer>
+<!-- BottomNavBar for Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile py-2 border-t border-outline-variant bg-clinical-white dark:bg-deep-forest">
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1">
+<span class="material-symbols-outlined">rebase_edit</span>
+<span class="font-label-sm text-label-sm">Shop</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-secondary-container dark:bg-primary-container text-on-secondary-container dark:text-on-primary-container rounded-full px-4 py-1 scale-95 transition-transform">
+<span class="material-symbols-outlined">brush</span>
+<span class="font-label-sm text-label-sm">Design</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1">
+<span class="material-symbols-outlined">shopping_basket</span>
+<span class="font-label-sm text-label-sm">Cart</span>
+</div>
+</nav>
+<script>
+        const dropZone = document.getElementById('drop-zone');
+        const fileInput = document.getElementById('file-input');
+        const previews = [
+            document.getElementById('preview-logo-1'),
+            document.getElementById('preview-logo-2'),
+            document.getElementById('preview-logo-3'),
+            document.getElementById('preview-logo-4'),
+            document.getElementById('preview-logo-5')
+        ];
+
+        dropZone.addEventListener('click', () => fileInput.click());
+
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('border-soft-sage');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('border-soft-sage');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('border-soft-sage');
+            const file = e.dataTransfer.files[0];
+            if (file && file.type.startsWith('image/')) {
+                handleFile(file);
+            }
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) handleFile(file);
+        });
+
+        function handleFile(file) {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                previews.forEach(preview => {
+                    preview.src = e.target.result;
+                    preview.classList.remove('opacity-0');
+                    preview.classList.add('opacity-80');
+                });
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // Tiny atmospheric effect for the canvas
+        document.querySelector('.canvas-grid').addEventListener('mousemove', (e) => {
+            const rect = e.target.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            e.target.style.background = `radial-gradient(circle at ${x}px ${y}px, #f3f4f3 0%, transparent 40%), radial-gradient(circle, #c2c8c1 1px, transparent 1px)`;
+            e.target.style.backgroundSize = `100% 100%, 40px 40px`;
+        });
+    </script>
+
